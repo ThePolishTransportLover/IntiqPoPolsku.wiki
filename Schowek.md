@@ -1,0 +1,1 @@
+Schowek Jest miejscem gdzie możesz napisać wiadomość do siebie, i np. później ją wysłać.
